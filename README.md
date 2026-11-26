@@ -16,6 +16,8 @@ Tenho mais de seis anos de experiência em desenvolvimento de software. Trabalho
 | --- | --- |
 | [Document Workflow API](https://github.com/melopwork-cmd/document-workflow-api) | Java e Spring Boot. API REST, validação, histórico transacional e testes de atualizações concorrentes. |
 | [Webhook Delivery Lab](https://github.com/melopwork-cmd/webhook-delivery-lab) | TypeScript e SQLite. Fila persistente, entrega assinada, idempotência e recuperação após falhas. |
+| [Painel de Operações](https://github.com/melopwork-cmd/painel-operacoes) | React e TypeScript. Filtros, visualização diária e exportação CSV em uma interface responsiva em português. |
+| [Conciliação de Transações](https://github.com/melopwork-cmd/conciliacao-transacoes) | Python e SQL. Valores em centavos exatos, divergências por linha e reimportação idempotente no SQLite. |
 | [GitHub Grounding Eval](https://github.com/melopwork-cmd/github-grounding-eval) | Python. Avaliação de respostas e citações com dados públicos do GitHub e testes reproduzíveis. |
 
 Projetos independentes desenvolvidos com auxílio de IA. Cada repositório traz instruções para executar o exemplo e os testes.
