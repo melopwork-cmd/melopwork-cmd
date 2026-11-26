@@ -1,25 +1,27 @@
 # Gabriel Melo
 
-Senior software engineer based in Recife, Brazil. I build and maintain web applications across APIs, databases, and user interfaces. My recent work includes document-processing and digital-signing systems. I also have hands-on experience integrating LLM APIs and shipping an AI feature to production.
+**Engenheiro de Software Sênior · Backend e Full Stack · Recife, PE, Brasil**
 
-## Portfolio
+Tenho mais de seis anos de experiência em desenvolvimento de software. Trabalho com Java e Spring Boot, TypeScript e Node.js, APIs REST e bancos relacionais. Também desenvolvo interfaces em Angular, React e Vue e integro modelos de linguagem a aplicações em produção.
 
-| Project | What it demonstrates |
+## Experiência em produção
+
+- **Accenture** — Liderei a evolução de plataformas de gestão documental, processamento e assinatura digital usadas por mais de 60 clientes. Trabalhei com Java, Spring Boot e Angular e reduzi a latência de processamento de documentos para menos de 200 ms.
+- **BBike Brasil** — Desenvolvi aplicações web, interfaces e integrações com terceiros, da primeira versão à implantação. Melhorei o tempo de resposta com otimização de consultas e cache no backend.
+- **IA aplicada** — Entreguei de ponta a ponta uma funcionalidade que integra uma API de LLM e atende usuários reais.
+
+## Projetos de portfólio
+
+| Projeto | O que o código demonstra |
 | --- | --- |
-| [Webhook Delivery Lab](https://github.com/melopwork-cmd/webhook-delivery-lab) | TypeScript, SQLite, idempotent event ingestion, signed delivery, retries, and crash recovery. |
-| [GitHub Grounding Eval](https://github.com/melopwork-cmd/github-grounding-eval) | Python, a reproducible public GitHub dataset, citation checks, and tests for unsupported answers. |
+| [Document Workflow API](https://github.com/melopwork-cmd/document-workflow-api) | Java e Spring Boot. API REST, validação, histórico transacional e testes de atualizações concorrentes. |
+| [Webhook Delivery Lab](https://github.com/melopwork-cmd/webhook-delivery-lab) | TypeScript e SQLite. Fila persistente, entrega assinada, idempotência e recuperação após falhas. |
+| [GitHub Grounding Eval](https://github.com/melopwork-cmd/github-grounding-eval) | Python. Avaliação de respostas e citações com dados públicos do GitHub e testes reproduzíveis. |
 
-These are independent portfolio projects built with AI assistance. Each repository includes a runnable example, tests, and notes on how it works.
+Projetos independentes desenvolvidos com auxílio de IA. Cada repositório traz instruções para executar o exemplo e os testes.
 
-## Stack
+## English
 
-- Backend and data · Java, Spring Boot, Node.js, Python, REST APIs, SQL
-- Frontend · TypeScript, React, Angular, Vue
-- Applied AI · LLM integration, AI agents, evaluation
+Senior Software Engineer based in Recife, Brazil, with 6+ years of experience building and improving production web applications. My core stack is Java and Spring Boot, TypeScript and Node.js, and SQL. At Accenture I worked on document workflows used by 60+ clients and reduced document-processing latency below 200 ms. I also shipped an LLM feature to production end to end. English C1.
 
-## Links
-
-- [Portfolio](https://cryptotelegrambot.com/Cue-Copilot-4/)
-- [LinkedIn](https://www.linkedin.com/in/g-abriel-melo)
-
-The metadata in GitHub Grounding Eval comes from [Spring Boot](https://github.com/spring-projects/spring-boot), [NestJS](https://github.com/nestjs/nest), [FastAPI](https://github.com/fastapi/fastapi), and [Playwright](https://github.com/microsoft/playwright).
+[LinkedIn](https://www.linkedin.com/in/g-abriel-melo) · [Portfólio](https://cryptotelegrambot.com/Cue-Copilot-4/)
